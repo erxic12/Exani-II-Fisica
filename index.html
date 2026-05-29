@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador EXANI-II Física</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div id="inicio" class="card">
+<h1>Simulador EXANI-II Física</h1>
+<p>24 Reactivos</p>
+<p>Tiempo recomendado: 45 minutos</p>
+<button onclick="iniciarExamen()">Comenzar</button>
+</div>
+
+<div id="examen" class="hidden">
+
+<div class="topbar">
+<div id="contador">Pregunta 1 de 24</div>
+<div id="timer">45:00</div>
+</div>
+
+<div class="progress">
+<div id="barra"></div>
+</div>
+
+<div class="card">
+<h2 id="pregunta"></h2>
+<div id="opciones"></div>
+
+<button id="siguiente" onclick="siguientePregunta()">
+Siguiente
+</button>
+</div>
+
+</div>
+
+<div id="resultado" class="hidden card">
+<h1>Resultado Final</h1>
+<h2 id="puntaje"></h2>
+<div id="detalle"></div>
+<button onclick="location.reload()">Reintentar</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
